@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://minkhantzaw-porfolio.onrender.com/sitemap.xml
+Sitemap: https://minkhantzaw-portfolio.onrender.com/sitemap.xml
