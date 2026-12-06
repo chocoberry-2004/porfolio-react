@@ -1,0 +1,17 @@
+import { portfolioData } from '../data/portfolio'
+
+const CURRENT_YEAR = new Date().getFullYear()
+
+export default function Footer() {
+  const { profile } = portfolioData
+
+  return (
+    <footer className="border-t border-slate-200/80 py-8 dark:border-slate-800/80">
+      <div className="mx-auto flex max-w-6xl items-center justify-center px-4 text-sm text-slate-500 sm:px-6 lg:px-8 dark:text-slate-400">
+        <p>
+          &copy; {CURRENT_YEAR} {profile.name}. Built with React &amp; Tailwind CSS.
+        </p>
+      </div>
+    </footer>
+  )
+}
