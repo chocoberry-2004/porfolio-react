@@ -9,7 +9,7 @@ export const portfolioData = {
     location: 'Yangon, Myanmar (Remote-friendly)',
     email: 'minkhantzaw5232oo4@gmail.com',
     avatar: '/assets/images/photo_2026-12-06_13-20-50.jpg',
-    resumeUrl: '#contact', // Replace with '/resume.pdf' when you add your CV to public/
+    resumeUrl: '/assets/minkhantzaw-resume.pdf',
   },
 
   navLinks: [
